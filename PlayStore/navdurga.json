@@ -1,0 +1,68 @@
+[
+  {
+    "id": "jay_adhya_shakti",
+    "title": "Jay Adhya Shakti",
+    "category": "aarti",
+    "order": 1,
+    "default_pdf_url": "https://storage.googleapis.com/navdurga-assets/pdf/jay_adhya_shakti_all.pdf",
+    "content": {
+      "gu": {
+        "language_name": "ગુજરાતી",
+        "title": "જય આધ્યા શક્તિ",
+        "pdf_url": "https://storage.googleapis.com/navdurga-assets/pdf/jay_adhya_shakti_gu.pdf",
+        "stanzas": [
+          "જય આધ્યા શક્તિ, મા જય આધ્યા શક્તિ,\nઅખંડ બ્રહ્માંડ નિપજાવ્યા, પડપંડમાં બેઠા.\nઓમ જયો જયો મા જગદંબે."
+        ]
+      },
+      "hi": {
+        "language_name": "हिन्दी",
+        "title": "जय आद्या शक्ति",
+        "pdf_url": "https://storage.googleapis.com/navdurga-assets/pdf/jay_adhya_shakti_hi.pdf",
+        "stanzas": [
+          "जय आद्या शक्ति, मा जय आद्या शक्ति,\nअखंड ब्रह्मांड निपजाव्या, पडपंडमां बेठा.\nओम जयो जयो मा जगदंबे."
+        ]
+      },
+      "en": {
+        "language_name": "English",
+        "title": "Jay Adhya Shakti",
+        "pdf_url": "https://storage.googleapis.com/navdurga-assets/pdf/jay_adhya_shakti_en.pdf",
+        "stanzas": [
+          "Jay Adhya Shakti, Maa Jay Adhya Shakti,\nAkhand Brahmaand Nipjaavya, Padpandma Betha.\nOm Jayo Jayo Maa Jagdambe."
+        ]
+      }
+    }
+  },
+  {
+    "id": "vishwambhari_stuti",
+    "title": "Vishwambhari Stuti",
+    "category": "stuti",
+    "order": 2,
+    "default_pdf_url": "https://storage.googleapis.com/navdurga-assets/pdf/vishwambhari_stuti_all.pdf",
+    "content": {
+      "gu": {
+        "language_name": "ગુજરાતી",
+        "title": "વિશ્વંભરી સ્તુતિ",
+        "pdf_url": "https://storage.googleapis.com/navdurga-assets/pdf/vishwambhari_stuti_gu.pdf",
+        "stanzas": [
+          "વિશ્વંભરી અખિલ વિશ્વ તણી જનેતા,\nવિદ્યાધરી વદનમાં વસજો વિધાતા;\nદુર્બુદ્ધિને દૂર કરી સદબુદ્ધિ આપો,\nમામ્ પાહિ ૐ ભગવતિ ભવદુઃખ કાપો."
+        ]
+      },
+      "hi": {
+        "language_name": "हिन्दी",
+        "title": "विश्वंभरी स्तुति",
+        "pdf_url": "https://storage.googleapis.com/navdurga-assets/pdf/vishwambhari_stuti_hi.pdf",
+        "stanzas": [
+          "विश्वंभरी अखिल विश्व तणी जनेता,\nविद्याधरी वदनमां वसजो विधाता;\nदुर्बुद्धि ने दूर करी सद्बुद्धि आपो,\nमाम् पाहि ॐ भगवति भवदुःख कापो."
+        ]
+      },
+      "en": {
+        "language_name": "English",
+        "title": "Vishwambhari Stuti",
+        "pdf_url": "https://storage.googleapis.com/navdurga-assets/pdf/vishwambhari_stuti_en.pdf",
+        "stanzas": [
+          "Vishwambhari Akhil Vishwa Tani Janeta,\nVidyadhari Vadanma Vasajo Vidhata;\nDurbuddhine Door Kari Sadbuddhi Aapo,\nMaam Paahi Om Bhagavati Bhavdukh Kaapo."
+        ]
+      }
+    }
+  }
+]
