@@ -1,0 +1,15 @@
+{
+  "v": 1,
+  "items": [
+    {
+      "id": "1",
+      "t": "Golden Trishul",
+      "full": "https://your-store.public.blob.vercel-storage.com/golden-trishul.webp"
+    },
+    {
+      "id": "2",
+      "t": "Mount Kailash",
+      "full": "https://your-store.public.blob.vercel-storage.com/mount-kailash.webp"
+    }
+  ]
+}
